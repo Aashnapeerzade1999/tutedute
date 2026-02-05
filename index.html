@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laundry Service</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    height:70px;
+    background:#0d6efd;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 60px;
+    color:white;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+
+.username{
+    font-weight:bold;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+    height:calc(100vh - 70px);
+    display:flex;
+    align-items:center;
+    padding:0 60px;
+}
+
+/* Left Side */
+
+.hero-left{
+    width:50%;
+}
+
+.hero-left h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero-left p{
+    font-size:18px;
+    margin-bottom:30px;
+    color:#555;
+}
+
+.hero-left button{
+    padding:14px 30px;
+    font-size:16px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.hero-left button:hover{
+    background:#084298;
+}
+
+/* Right Side */
+
+.hero-right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-right img{
+    width:80%;
+    max-width:450px;
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 5 / span 5;
+}
+
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+}
+
+.div3 {
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    grid-row-start: 3;
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 3;
+}
+
+.div5 {
+    grid-column-start: 5;
+    grid-row-start: 1;
+}
+
+.div6 {
+    grid-column-start: 5;
+    grid-row-start: 2;
+}
+   .parent img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:8px;
+}
+/* Image Hover Move Effect */
+.parent img{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.parent img:hover{
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">LaundryHub</div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <div class="username">Aashna</div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+        <h1>Premium Laundry Services</h1>
+        <p>
+            Fast, affordable and professional laundry & dry cleaning services
+            at your doorstep.
+        </p>
+        <button>Book a Service Today</button>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" alt="Laundry Service">
+    </div>
+
+</section>
+<div class="parent">
+    <div class="div1">
+        <img src="https://images.squarespace-cdn.com/content/v1/665b7bb63a5ec7238419db2c/4877f001-77f1-47ca-8d1e-e9b8ded7c0d7/5.22.23_The+Laundry+Basket-91077.jpg" />
+    </div>
+
+    <div class="div2">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" />
+    </div>
+
+    <div class="div3">
+        <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac" />
+    </div>
+
+    <div class="div4">
+        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c" />
+    </div>
+
+    <div class="div5">
+        <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da" />
+    </div>
+
+    <div class="div6">
+        <img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344" />
+    </div>
+</div>
+
+</body>
+</html>
